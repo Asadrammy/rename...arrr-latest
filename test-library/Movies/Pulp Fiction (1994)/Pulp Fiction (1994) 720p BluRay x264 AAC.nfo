@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<movie>
+    <title>Pulp Fiction</title>
+    <year>1994</year>
+    <plot>Sample plot for Pulp Fiction</plot>
+    <rating>8.5</rating>
+</movie>

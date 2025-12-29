@@ -1,0 +1,31 @@
+.rename-only-view {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #ffffff;
+}
+
+.rename-only-header {
+  padding: 1rem 1.5rem;
+  background: #f9f9f9;
+  border-bottom: 1px solid #ddd;
+}
+
+.rename-only-header h2 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1.25rem;
+  color: #333;
+}
+
+.rename-only-subtitle {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.rename-only-content {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+

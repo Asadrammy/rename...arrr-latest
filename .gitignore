@@ -1,0 +1,106 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Frontend
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Application specific
+*.arrr
+.renamearrr/
+config.json
+usage.json
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.exe
+*.msi
+*.dmg
+*.app
+*.pkg
+
+# Electron
+frontend/out/
+frontend/dist-electron/
+frontend/dist-installer/
+electron-v*/
+electron-*.zip
+*.zip
+
+# Large media files (test files)
+*.mkv
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.flv
+*.webm
+*.m4v
+*.3gp
+
+# Large images (keep small ones)
+*.jpg
+*.jpeg
+*.png
+!frontend/src/logo.jpg
+!frontend/build/icon.*
+!frontend/resources/*.png
+
+# Vite cache
+.vite/
+
+# Test library (may contain large files)
+test-library/**/*.mkv
+test-library/**/*.mp4
+test-library/**/*.avi
+
+# Log files
+*.log
+electron-start.log
+build-output.log
+frontend-output.log

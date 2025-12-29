@@ -1,0 +1,141 @@
+.file-selector {
+  width: 100%;
+}
+
+.drop-zone {
+  border: 2px dashed #cbd5e0;
+  border-radius: 6px;
+  padding: 1.5rem 1.5rem;
+  text-align: center;
+  background: #f7fafc;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.drop-zone.dragging {
+  border-color: #667eea;
+  background: #edf2f7;
+  transform: scale(1.02);
+}
+
+.drop-zone-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.drop-zone-content svg {
+  color: #a0aec0;
+  margin-bottom: 0.3rem;
+  width: 48px;
+  height: 48px;
+}
+
+.drop-zone.dragging svg {
+  color: #667eea;
+}
+
+.drop-zone-text {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #4a5568;
+  margin: 0;
+}
+
+.drop-zone-subtext {
+  font-size: 0.75rem;
+  color: #718096;
+  margin: 0;
+}
+
+.file-input-label {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: #667eea;
+  color: white;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-size: 0.8rem;
+}
+
+.file-input-label:hover {
+  background: #5568d3;
+}
+
+.file-input {
+  display: none;
+}
+
+.selected-files {
+  margin-top: 1rem;
+}
+
+.selected-files h3 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 0.6rem;
+}
+
+.file-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.file-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.5rem 0.75rem;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  transition: all 0.2s;
+}
+
+.file-item:hover {
+  border-color: #cbd5e0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.file-name {
+  flex: 1;
+  font-size: 0.75rem;
+  color: #2d3748;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.file-size {
+  font-size: 0.7rem;
+  color: #718096;
+  font-weight: 500;
+}
+
+.remove-btn {
+  background: #fc8181;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1.25rem;
+  line-height: 1;
+  transition: background 0.2s;
+}
+
+.remove-btn:hover {
+  background: #f56565;
+}
+

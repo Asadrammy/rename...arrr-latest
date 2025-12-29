@@ -1,0 +1,46 @@
+appId: com.renamearrr.app
+productName: Rename...arrr
+copyright: Copyright © 2024
+
+directories:
+  buildResources: build
+  output: dist-installer
+
+files:
+  - "dist/**/*"
+  - "electron/**/*"
+  - "package.json"
+  - "resources/**/*"
+  - "!node_modules"
+
+extraResources:
+  - from: "../backend/dist/backend-server.exe"
+    to: "backend-server.exe"
+    filter:
+      - "**/*"
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: build/icon.ico  # Valid ICO file created from PNG
+  requestedExecutionLevel: requireAdministrator
+  artifactName: "${productName}-Setup-${version}.${ext}"
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: "Rename...arrr"
+  installerIcon: build/icon.ico  # Valid ICO file created from PNG
+  uninstallerIcon: build/icon.ico  # Valid ICO file created from PNG
+  installerHeaderIcon: build/icon.ico  # Valid ICO file created from PNG
+  menuCategory: true
+  runAfterFinish: true
+  # license: "LICENSE.txt"  # Uncomment when license file is available
+  # include: build/installer.nsh  # Uncomment if custom NSIS script is needed
+
+publish: null
+

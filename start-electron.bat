@@ -1,0 +1,3 @@
+@echo off
+echo Starting Electron app...
+"D:\projects\rename\rename...arrr\electron-v35.7.5-win32-x64\electron.exe" "D:\projects\rename\rename...arrr\frontend\electron\main.js"

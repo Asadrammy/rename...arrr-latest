@@ -1,0 +1,365 @@
+.episodes-browser {
+  padding: 16px;
+  background: var(--color-surface, #ffffff);
+  border-radius: 12px;
+  margin-top: 16px;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.episodes-browser-empty {
+  padding: 20px;
+  background: var(--color-surface, #ffffff);
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  margin-top: 16px;
+  color: var(--color-text-secondary, #666);
+  text-align: center;
+}
+
+.episodes-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.episodes-header h3 {
+  margin: 0;
+  font-size: 20px;
+  color: var(--color-text, #1f2933);
+  line-height: 1.2;
+}
+
+.episodes-note {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--color-text-secondary, #5f6a85);
+}
+
+.episodes-note-secondary {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: var(--color-text, #4b5563);
+  opacity: 0.85;
+}
+
+.episodes-open-external {
+  border: none;
+  background: var(--color-primary, #6366f1);
+  color: white;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  white-space: nowrap;
+  flex-shrink: 0;
+  align-self: flex-start;
+}
+
+.episodes-open-external:hover {
+  background: #4f46e5;
+}
+
+.episodes-search-row {
+  display: flex;
+  gap: 0.5rem;
+  align-items: stretch;
+  width: 100%;
+}
+
+.episodes-search-row input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--color-border, #e0e0e0);
+  font-size: 14px;
+  min-width: 0;
+}
+
+.episodes-search-row button {
+  border: none;
+  background: var(--color-primary, #6366f1);
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.episodes-search-row button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.episodes-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 16px;
+  align-items: start;
+}
+
+@media (max-width: 1024px) {
+  .episodes-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+.episodes-results,
+.episodes-details {
+  background: #fff;
+  border: 1px solid rgba(15, 23, 42, 0.05);
+  border-radius: 10px;
+  padding: 14px;
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow: hidden;
+}
+
+.episodes-results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 4px;
+  flex-shrink: 0;
+}
+
+.episodes-results-count {
+  font-size: 12px;
+  color: var(--color-text-secondary, #777);
+}
+
+.episodes-results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  overflow-y: auto;
+  max-height: 420px;
+  padding-right: 6px;
+}
+
+.episodes-result-card {
+  display: grid;
+  grid-template-columns: 68px 1fr;
+  gap: 8px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: var(--color-background, #f9fafb);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease;
+  align-items: start;
+}
+
+.episodes-result-card.active {
+  border-color: var(--color-primary, #6366f1);
+  background: rgba(99, 102, 241, 0.08);
+}
+
+.episodes-result-card:hover:not(.active) {
+  border-color: rgba(99, 102, 241, 0.3);
+}
+
+.episodes-result-poster {
+  width: 68px;
+  height: 96px;
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--color-border, #e5e7eb);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  color: #7f7f7f;
+}
+
+.episodes-result-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.episodes-result-content strong {
+  display: block;
+  font-size: 15px;
+  margin-bottom: 4px;
+  line-height: 1.3;
+}
+
+.episodes-result-content p {
+  margin: 0;
+  font-size: 12px;
+  color: var(--color-text-secondary, #5f6a85);
+  line-height: 1.4;
+  max-height: 40px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.episodes-result-meta {
+  display: block;
+  font-size: 11px;
+  color: var(--color-text-secondary, #828282);
+  margin-bottom: 4px;
+}
+
+.episodes-show-card {
+  display: flex;
+  gap: 10px;
+  padding: 10px 0;
+  align-items: flex-start;
+}
+
+.episodes-show-poster {
+  width: 110px;
+  height: 150px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: rgba(15, 23, 42, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-secondary, #7f7f7f);
+  flex-shrink: 0;
+}
+
+.episodes-show-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.episodes-show-copy h4 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.episodes-show-copy p {
+  margin: 6px 0;
+  color: var(--color-text-secondary, #5f6a85);
+  font-size: 13px;
+}
+
+.episodes-show-meta {
+  display: flex;
+  gap: 1rem;
+  font-size: 12px;
+  color: var(--color-text-secondary, #6b7280);
+}
+
+.episodes-season-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--color-text-secondary, #6b7280);
+  flex-shrink: 0;
+}
+
+.episodes-season-controls select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid var(--color-border, #d1d5db);
+  font-size: 13px;
+  background: white;
+  cursor: pointer;
+}
+
+.episodes-season-episodes {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+  max-height: 420px;
+}
+
+.episodes-episode-card {
+  display: grid;
+  grid-template-columns: 50px 1fr 120px;
+  gap: 10px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  background: #f8fafc;
+  align-items: start;
+}
+
+.episodes-episode-index {
+  font-weight: 600;
+  color: var(--color-primary, #6366f1);
+  font-size: 13px;
+  line-height: 1.2;
+  display: flex;
+  align-items: center;
+}
+
+.episodes-episode-body h5 {
+  margin: 0 0 4px;
+  font-size: 14px;
+}
+
+.episodes-episode-body p {
+  margin: 0;
+  font-size: 12px;
+  color: var(--color-text-secondary, #555);
+  line-height: 1.4;
+}
+
+.episodes-episode-meta {
+  margin-top: 6px;
+  display: flex;
+  gap: 10px;
+  font-size: 11px;
+  color: #888;
+}
+
+.episodes-episode-still {
+  width: 120px;
+  height: 68px;
+  border-radius: 8px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.episodes-episode-still img {
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.1);
+}
+
+.episodes-error {
+  color: #b91c1c;
+  font-size: 12px;
+  padding: 8px 0;
+  margin: 0;
+}
+
+.episodes-loading {
+  font-size: 13px;
+  color: var(--color-text-secondary, #6b7280);
+  padding: 10px;
+  text-align: center;
+}
+
+.episodes-placeholder {
+  font-size: 13px;
+  color: var(--color-text-secondary, #7c7c7c);
+  text-align: center;
+  padding: 20px;
+  margin: auto 0;
+}

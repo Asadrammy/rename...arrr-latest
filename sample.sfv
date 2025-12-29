@@ -1,0 +1,12 @@
+; Sample SFV file for testing
+; This file contains CRC32 checksums for file verification
+; Format: filename checksum
+
+test_video_001.mkv A1B2C3D4
+test_video_002.mkv E5F6G7H8
+test_video_003.mkv I9J0K1L2
+sample_episode_S01E01.mp4 12345678
+sample_episode_S01E02.mp4 87654321
+test_file_001.avi ABCD1234
+test_file_002.avi EFGH5678
+

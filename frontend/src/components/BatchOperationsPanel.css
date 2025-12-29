@@ -1,0 +1,173 @@
+.batch-operations-panel {
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: #f8f9fa;
+}
+
+.batch-operations-panel h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.batch-selection-info {
+  padding: 10px;
+  background-color: #e7f3ff;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  font-weight: 500;
+  color: #007bff;
+}
+
+.batch-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  color: white;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: #0056b3;
+}
+
+.btn-primary:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.batch-progress {
+  margin-bottom: 20px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 24px;
+  background-color: #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: #007bff;
+  transition: width 0.3s ease;
+}
+
+.progress-text {
+  text-align: center;
+  font-weight: 500;
+  color: #333;
+}
+
+.batch-error {
+  padding: 12px;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 4px;
+  color: #721c24;
+  margin-bottom: 20px;
+}
+
+.batch-log {
+  margin-top: 20px;
+}
+
+.batch-log h4 {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.log-entries {
+  max-height: 200px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: white;
+  padding: 10px;
+}
+
+.log-entry {
+  display: flex;
+  gap: 10px;
+  padding: 4px 0;
+  font-size: 13px;
+  font-family: monospace;
+}
+
+.log-time {
+  color: #6c757d;
+  min-width: 80px;
+}
+
+.log-message {
+  flex: 1;
+}
+
+.log-entry.log-info .log-message {
+  color: #333;
+}
+
+.log-entry.log-success .log-message {
+  color: #28a745;
+}
+
+.log-entry.log-error .log-message {
+  color: #dc3545;
+}
+
+@media (prefers-color-scheme: dark) {
+  .batch-operations-panel {
+    background-color: #2d2d2d;
+    border-color: #444;
+    color: #e0e0e0;
+  }
+
+  .batch-selection-info {
+    background-color: #1e3a5f;
+    color: #80bfff;
+  }
+
+  .progress-bar {
+    background-color: #444;
+  }
+
+  .progress-fill {
+    background-color: #007bff;
+  }
+
+  .progress-text {
+    color: #e0e0e0;
+  }
+
+  .batch-error {
+    background-color: #5c2529;
+    border-color: #722f37;
+    color: #f8d7da;
+  }
+
+  .log-entries {
+    background-color: #1e1e1e;
+    border-color: #444;
+  }
+
+  .log-entry.log-info .log-message {
+    color: #e0e0e0;
+  }
+}
+

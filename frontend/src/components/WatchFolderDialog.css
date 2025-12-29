@@ -1,0 +1,466 @@
+.watch-folder-dialog-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.watch-folder-dialog {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  width: 90%;
+  max-width: 800px;
+  max-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  animation: slideUp 0.2s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.watch-folder-dialog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.watch-folder-dialog-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.watch-folder-dialog-close {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: #666;
+  cursor: pointer;
+  padding: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.watch-folder-dialog-close:hover {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.watch-folder-dialog-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1.5rem;
+}
+
+.watch-folder-info {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: #f5f5f5;
+  border-radius: 4px;
+}
+
+.watch-folder-info p {
+  margin: 0;
+  color: #333;
+  font-size: 0.9rem;
+}
+
+.watch-folder-error {
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  background: #ffebee;
+  color: #c62828;
+  border-radius: 4px;
+  font-size: 0.875rem;
+}
+
+.watch-folder-add-section {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: #fafafa;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+}
+
+.watch-folder-add-section h3 {
+  margin: 0 0 1rem 0;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.watch-folder-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.watch-folder-form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.watch-folder-form-row label {
+  font-weight: 500;
+  color: #333;
+  font-size: 0.9rem;
+}
+
+.watch-folder-path-input {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.watch-folder-path-field {
+  flex: 1;
+  padding: 0.625rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.watch-folder-path-field:focus {
+  outline: none;
+  border-color: #2196f3;
+  box-shadow: 0 0 0 2px rgba(33, 150, 243, 0.1);
+}
+
+.watch-folder-browse-btn {
+  padding: 0.625rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: white;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: all 0.2s;
+}
+
+.watch-folder-browse-btn:hover {
+  background: #f0f0f0;
+  border-color: #bbb;
+}
+
+.watch-folder-preset-select {
+  padding: 0.625rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  background: white;
+  cursor: pointer;
+}
+
+.watch-folder-preset-select:focus {
+  outline: none;
+  border-color: #2196f3;
+  box-shadow: 0 0 0 2px rgba(33, 150, 243, 0.1);
+}
+
+.watch-folder-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  background: white;
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+}
+
+.watch-folder-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.watch-folder-checkbox input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.watch-folder-checkbox input[type="checkbox"]:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.watch-folder-checkbox span {
+  color: #333;
+}
+
+.watch-folder-add-btn {
+  padding: 0.75rem 1.5rem;
+  background: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.watch-folder-add-btn:hover:not(:disabled) {
+  background: #1976d2;
+}
+
+.watch-folder-add-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.watch-folder-list-section {
+  margin-top: 1.5rem;
+}
+
+.watch-folder-list-section h3 {
+  margin: 0 0 1rem 0;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.watch-folder-loading,
+.watch-folder-empty {
+  text-align: center;
+  padding: 2rem 1rem;
+  color: #666;
+}
+
+.watch-folder-empty p {
+  margin: 0.5rem 0;
+}
+
+.watch-folder-empty-hint {
+  font-size: 0.85rem;
+  color: #999;
+}
+
+.watch-folder-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.watch-folder-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  transition: all 0.2s;
+}
+
+.watch-folder-item:hover {
+  border-color: #ccc;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.watch-folder-item-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.watch-folder-item-path {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.watch-folder-status-indicator {
+  font-size: 0.75rem;
+  flex-shrink: 0;
+}
+
+.watch-folder-path-text {
+  flex: 1;
+  font-weight: 500;
+  color: #333;
+  word-break: break-all;
+  font-size: 0.9rem;
+}
+
+.watch-folder-item-config {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.watch-folder-config-badge {
+  padding: 0.25rem 0.5rem;
+  background: #e3f2fd;
+  color: #1976d2;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.watch-folder-remove-btn {
+  padding: 0.5rem 1rem;
+  background: #f44336;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  flex-shrink: 0;
+  margin-left: 1rem;
+}
+
+.watch-folder-remove-btn:hover {
+  background: #d32f2f;
+}
+
+.watch-folder-dialog-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding: 1rem 1.5rem;
+  border-top: 1px solid #e0e0e0;
+  background: #fafafa;
+}
+
+.watch-folder-btn {
+  padding: 0.625rem 1.25rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: white;
+  color: #333;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.watch-folder-btn:hover:not(:disabled) {
+  background: #f0f0f0;
+  border-color: #bbb;
+}
+
+.watch-folder-btn-close {
+  background: #6c757d;
+  color: white;
+  border-color: #6c757d;
+}
+
+.watch-folder-btn-close:hover:not(:disabled) {
+  background: #5a6268;
+  border-color: #545b62;
+}
+
+.watch-folder-detected-section {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: #f0f7ff;
+  border-radius: 6px;
+  border: 1px solid #b3d9ff;
+}
+
+.watch-folder-detected-section h3 {
+  margin: 0;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.watch-folder-add-detected-btn {
+  padding: 0.5rem 1rem;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.watch-folder-add-detected-btn:hover {
+  background: #45a049;
+}
+
+.watch-folder-detected-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-height: 300px;
+  overflow-y: auto;
+  margin-top: 1rem;
+}
+
+.watch-folder-detected-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  background: white;
+  border: 1px solid #b3d9ff;
+  border-radius: 4px;
+}
+
+.watch-folder-detected-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.watch-folder-detected-name {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 0.25rem;
+  font-size: 0.9rem;
+}
+
+.watch-folder-detected-path {
+  font-size: 0.8rem;
+  color: #666;
+  word-break: break-all;
+  margin-bottom: 0.25rem;
+}
+
+.watch-folder-detected-title {
+  font-size: 0.8rem;
+  color: #4CAF50;
+  font-weight: 500;
+}
+
+.watch-folder-detected-time {
+  font-size: 0.75rem;
+  color: #999;
+  flex-shrink: 0;
+  margin-left: 1rem;
+}
+

@@ -1,0 +1,265 @@
+.tmm-header {
+  background: #2d2d2d;
+  color: #e0e0e0;
+  padding: 0.5rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #3d3d3d;
+  min-height: 50px;
+  height: 50px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.tmm-header-left {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 0 0 auto;
+}
+
+.tmm-header-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+
+.tmm-header-navigation {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-direction: row;
+  height: 100%;
+  justify-content: flex-start;
+  padding: 0;
+}
+
+.tmm-nav-btn {
+  background: transparent;
+  border: none;
+  color: #999;
+  padding: 0.15rem 0.35rem;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.1rem;
+  transition: all 0.2s;
+  min-width: 40px;
+  height: 100%;
+}
+
+.tmm-nav-btn:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: #e0e0e0;
+}
+
+.tmm-nav-btn.active {
+  color: #ff8800;
+  background: rgba(255, 136, 0, 0.1);
+}
+
+.tmm-nav-btn.active svg {
+  color: #ff8800;
+}
+
+.tmm-nav-label {
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+.tmm-nav-btn.active .tmm-nav-label {
+  color: #ff8800;
+}
+
+.tmm-version {
+  color: #999;
+  font-size: 0.8rem;
+  font-weight: 400;
+  margin-left: 0.25rem;
+}
+
+.tmm-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0;
+}
+
+.tmm-header-dropdown {
+  position: relative;
+}
+
+.tmm-action-btn {
+  background: transparent;
+  border: none;
+  color: #e0e0e0;
+  padding: 0.5rem 0.9rem;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  transition: all 0.2s;
+  position: relative;
+  white-space: nowrap;
+}
+
+.tmm-action-btn:hover {
+  background: #3d3d3d;
+}
+
+.tmm-action-btn svg {
+  flex-shrink: 0;
+}
+
+/* Icon colors matching TMM design */
+.tmm-icon-update {
+  color: #4fc3f7; /* Light blue */
+}
+
+.tmm-icon-search {
+  color: #ba68c8; /* Purple */
+}
+
+.tmm-icon-edit {
+  color: #66bb6a; /* Green */
+}
+
+.tmm-icon-rename {
+  color: #ff8800; /* Orange */
+}
+
+/* Button hover effects with icon colors */
+.tmm-btn-update:hover .tmm-icon-update {
+  color: #29b6f6;
+}
+
+.tmm-btn-search:hover .tmm-icon-search {
+  color: #ab47bc;
+}
+
+.tmm-btn-edit:hover .tmm-icon-edit {
+  color: #4caf50;
+}
+
+.tmm-btn-rename:hover .tmm-icon-rename {
+  color: #ff7700;
+}
+
+.tmm-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  min-width: 280px;
+  z-index: 1000;
+  margin-top: 4px;
+  padding: 0.25rem 0;
+}
+
+.tmm-dropdown-menu button {
+  width: 100%;
+  text-align: left;
+  padding: 0.5rem 1rem;
+  border: none;
+  background: transparent;
+  color: #333;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  transition: background 0.15s;
+}
+
+.tmm-dropdown-menu button:hover {
+  background: #f0f0f0;
+}
+
+.tmm-dropdown-menu button svg,
+.tmm-dropdown-menu button span {
+  flex-shrink: 0;
+  width: 16px;
+  text-align: center;
+}
+
+.tmm-dropdown-divider {
+  height: 1px;
+  background: #e0e0e0;
+  margin: 0.25rem 0;
+}
+
+.tmm-header-right {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 0 0 auto;
+  padding: 0;
+}
+
+.tmm-icon-btn {
+  background: transparent;
+  border: none;
+  color: #e0e0e0;
+  width: 32px;
+  height: 32px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: background 0.2s;
+}
+
+.tmm-icon-btn:hover {
+  background: #3d3d3d;
+}
+
+.tmm-icon-btn.locked {
+  color: #4caf50;
+}
+
+.tmm-icon-btn.unlocked {
+  color: #4caf50;
+}
+
+.tmm-icon-btn.has-notifications {
+  color: #f44336;
+}
+
+.tmm-icon-btn.has-notifications svg {
+  color: #f44336;
+}
+
+.tmm-notification-badge {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 8px;
+  height: 8px;
+  background: #f44336;
+  border-radius: 50%;
+  border: 1px solid #2d2d2d;
+}
+
